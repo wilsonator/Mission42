@@ -16,7 +16,7 @@ def equal():
     try:
         result = str(eval(expression))
         expressionLabel.configure(text=result)
-        #wrap the result in paranthese for PEMDAS
+        #wrap the result in parantheses for PEMDAS
         expression = "(" + expression + ")"
     except:
         #if a calculation is impossible throw N/A and then clear the output
