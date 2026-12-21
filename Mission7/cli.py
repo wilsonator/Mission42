@@ -44,8 +44,19 @@ while True:
 
 
         if subcommand in ("client", "c", "C", "cli", "-C"):
-            operation = ""
-            response = requests.post(ghostwriterAPIEndpoint)
+            operation = """
+            query MyQuery {
+                client {
+                    id
+                    name
+                }
+            }
+            """
+            response = requests.post(ghostwriterAPIEndpoint, json={"query": operation},headers={"Authorization": "Bearer " + ghostwriterAPIKey})
+            
+
+
+
             
 
 
